@@ -1,2 +1,0 @@
-# Naxs-Ultimate
-Hi
